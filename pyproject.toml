@@ -1,0 +1,14 @@
+[project]
+name = "ai-brain"
+version = "0.1.0"
+description = "A tiny AI Brain agent, traced and evaluated with LangSmith. Companion code for \"LangSmith 101: Building AI Evals\"."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=1.0",
+    "langsmith>=0.14.12",
+    "python-dotenv>=1.0",
+]
+
+[tool.uv]
+package = false
